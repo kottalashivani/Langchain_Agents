@@ -1,0 +1,8 @@
+
+streamlit
+langchain
+langchain-groq
+langchain-tavily
+tavily-python
+python-dotenv
+requests
